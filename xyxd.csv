@@ -1,0 +1,50 @@
+date,value,category,region,sales,product
+2025-01-01,18.50,Electronics,North,1250,Wireless Mouse
+2025-01-02,12.00,Office Supplies,South,480,Notebook Set
+2025-01-03,24.99,Home,East,920,Ceramic Mug
+2025-01-04,39.50,Electronics,West,2140,Bluetooth Speaker
+2025-01-05,8.75,Office Supplies,Central,350,Ballpoint Pens
+2025-01-06,56.00,Furniture,North,3360,Desk Lamp
+2025-01-07,15.25,Home,South,610,Cotton Towel
+2025-01-08,29.99,Electronics,East,1800,USB-C Hub
+2025-01-09,6.50,Office Supplies,West,260,Sticky Notes
+2025-01-10,74.00,Furniture,Central,4440,Office Chair
+2025-01-11,21.00,Home,North,1050,Storage Basket
+2025-01-12,44.95,Electronics,South,2697,Webcam
+2025-01-13,11.50,Office Supplies,East,575,Paper Ream
+2025-01-14,32.00,Home,West,1280,Throw Blanket
+2025-01-15,89.99,Furniture,Central,5399,Bookshelf
+2025-01-16,17.75,Electronics,North,1065,Keyboard
+2025-01-17,9.99,Office Supplies,South,400,Highlighter Set
+2025-01-18,27.50,Home,East,1100,Water Bottle
+2025-01-19,64.00,Electronics,West,3840,Smart Watch
+2025-01-20,13.25,Office Supplies,Central,530,Desk Organizer
+2025-01-21,42.00,Furniture,North,2520,Side Table
+2025-01-22,19.99,Home,South,800,Floor Mat
+2025-01-23,35.00,Electronics,East,2100,Headphones
+2025-01-24,7.25,Office Supplies,West,290,Index Cards
+2025-01-25,58.50,Furniture,Central,3510,Filing Cabinet
+2025-01-26,23.00,Home,North,1150,Kitchen Canister
+2025-01-27,49.99,Electronics,South,2999,Portable Charger
+2025-01-28,14.00,Office Supplies,East,560,Folder Pack
+2025-01-29,31.75,Home,West,1270,Wall Clock
+2025-01-30,95.00,Furniture,Central,5700,Standing Desk
+2025-01-31,16.50,Electronics,North,990,Phone Stand
+2025-02-01,10.25,Office Supplies,South,410,Correction Tape
+2025-02-02,28.00,Home,East,1120,Serving Tray
+2025-02-03,52.00,Electronics,West,3120,Wi-Fi Router
+2025-02-04,5.99,Office Supplies,Central,240,Envelope Pack
+2025-02-05,68.00,Furniture,North,4080,Ergonomic Stool
+2025-02-06,22.50,Home,South,900,Planter Set
+2025-02-07,37.99,Electronics,East,2279,Mechanical Keyboard
+2025-02-08,12.75,Office Supplies,West,510,Clipboard
+2025-02-09,81.00,Furniture,Central,4860,Drawer Unit
+2025-02-10,25.00,Home,North,1250,Bath Mat
+2025-02-11,46.50,Electronics,South,2790,External SSD
+2025-02-12,8.25,Office Supplies,East,330,Glue Stick Pack
+2025-02-13,33.00,Home,West,1320,Photo Frame
+2025-02-14,72.50,Furniture,Central,4350,Conference Chair
+2025-02-15,20.00,Electronics,North,1200,Noise-Canceling Earbuds
+2025-02-16,15.99,Office Supplies,South,640,Planner
+2025-02-17,26.75,Home,East,1070,LED Bulb Set
+2025-02-18,59.99,Electronics,West,3599,Action Camera
